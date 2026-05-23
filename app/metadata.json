@@ -1,0 +1,6 @@
+{
+  "name": "Yoama Football",
+  "description": "Live football scores app with match statistics, commentary, live league standings, football news, and an interactive match simulator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
